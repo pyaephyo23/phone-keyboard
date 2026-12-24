@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
+  <title>Phone Keyboard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="status-bar">
+      <span id="status" class="status">Connected</span>
+      <div class="mode-switch" role="group" aria-label="Typing mode">
+        <button type="button" class="mode-btn active" id="mode-live" data-mode="live">Live</button>
+        <button type="button" class="mode-btn" id="mode-send" data-mode="send">Send</button>
+      </div>
+    </header>
+    <section class="editor-wrap">
+      <textarea
+        id="input-box"
+        class="input-box"
+        placeholder="Type here to send text to your PC..."
+        autocomplete="off"
+        autocapitalize="sentences"
+        spellcheck="true"
+      ></textarea>
+    </section>
+    <footer class="controls">
+      <div class="btn-row">
+        <button type="button" class="key-btn" data-key="left" aria-label="Left arrow">←</button>
+        <button type="button" class="key-btn" data-key="up" aria-label="Up arrow">↑</button>
+        <button type="button" class="key-btn" data-key="down" aria-label="Down arrow">↓</button>
+        <button type="button" class="key-btn" data-key="right" aria-label="Right arrow">→</button>
+      </div>
+      <div class="btn-row">
+        <button type="button" class="key-btn" id="btn-backspace">⌫ Backspace</button>
+        <button type="button" class="key-btn primary" data-key="enter">↵ Enter</button>
+        <button type="button" class="key-btn primary hidden" id="btn-send">Send</button>
+        <button type="button" class="key-btn secondary" id="btn-clear">Clear box</button>
+      </div>
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
