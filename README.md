@@ -2,6 +2,10 @@
 
 Type on your phone and have the text appear at the cursor on your Windows PC, in whatever app has focus.
 
+## Why I Built This
+
+I can't type Myanmar font on my PC and I'm slow at typing there, so I built this to use my phone's keyboard to type much faster directly onto my PC—supporting English, Myanmar (Unicode), and Japanese without needing extra keyboard layouts on Windows.
+
 ## Requirements
 
 - Windows 10 or 11
